@@ -1,0 +1,30 @@
+C:\Users\Lenovo\OneDrive - esoft.lk\Desktop\HNDIT\Student Management System\Student Management System\bin\Debug\Student Management System.exe.config
+C:\Users\Lenovo\OneDrive - esoft.lk\Desktop\HNDIT\Student Management System\Student Management System\bin\Debug\Student Management System.exe
+C:\Users\Lenovo\OneDrive - esoft.lk\Desktop\HNDIT\Student Management System\Student Management System\bin\Debug\Student Management System.pdb
+C:\Users\Lenovo\OneDrive - esoft.lk\Desktop\HNDIT\Student Management System\Student Management System\obj\Debug\Student Management System.csprojResolveAssemblyReference.cache
+C:\Users\Lenovo\OneDrive - esoft.lk\Desktop\HNDIT\Student Management System\Student Management System\obj\Debug\Student_Management_System.frmlogin.resources
+C:\Users\Lenovo\OneDrive - esoft.lk\Desktop\HNDIT\Student Management System\Student Management System\obj\Debug\Student_Management_System.Properties.Resources.resources
+C:\Users\Lenovo\OneDrive - esoft.lk\Desktop\HNDIT\Student Management System\Student Management System\obj\Debug\Student Management System.csproj.GenerateResource.Cache
+C:\Users\Lenovo\OneDrive - esoft.lk\Desktop\HNDIT\Student Management System\Student Management System\obj\Debug\Student Management System.exe
+C:\Users\Lenovo\OneDrive - esoft.lk\Desktop\HNDIT\Student Management System\Student Management System\obj\Debug\Student Management System.pdb
+C:\Users\Lenovo\OneDrive - esoft.lk\Desktop\HNDIT\Student Management System\Student Management System\obj\Debug\Student_Management_System.frmmain.resources
+C:\Users\Lenovo\OneDrive - esoft.lk\Desktop\HNDIT\Student Management System\Student Management System\obj\Debug\Student_Management_System.frmRegStu.resources
+C:\Users\Lenovo\OneDrive - esoft.lk\Desktop\HNDIT\Student Management System\Student Management System\obj\Debug\Student_Management_System.frmViewStu.resources
+C:\Users\Lenovo\OneDrive - esoft.lk\Desktop\HNDIT\Student Management System\Student Management System\obj\Debug\Student_Management_System.Form5.resources
+F:\Dillu\Student Management System.zip\Student Management System\Student Management System\bin\Debug\Student Management System.exe.config
+F:\Dillu\Student Management System.zip\Student Management System\Student Management System\obj\Debug\Student Management System.exe
+F:\Dillu\Student Management System.zip\Student Management System\Student Management System\obj\Debug\Student Management System.pdb
+C:\Users\DELL\Desktop\SMS\HNDIT\Student Management System.zip\Student Management System\Student Management System\bin\Debug\Student Management System.exe.config
+C:\Users\DELL\Desktop\SMS\HNDIT\Student Management System.zip\Student Management System\Student Management System\obj\Debug\Student Management System.exe
+C:\Users\DELL\Desktop\SMS\HNDIT\Student Management System.zip\Student Management System\Student Management System\obj\Debug\Student Management System.pdb
+C:\Users\DELL\Desktop\SMS\HNDIT\Student Management System.zip\Student Management System\Student Management System\bin\Debug\Student Management System.exe
+C:\Users\DELL\Desktop\SMS\HNDIT\Student Management System.zip\Student Management System\Student Management System\bin\Debug\Student Management System.pdb
+C:\Users\DELL\Desktop\SMS\HNDIT\Student Management System.zip\Student Management System\Student Management System\obj\Debug\Student Management System.csprojResolveAssemblyReference.cache
+C:\Users\DELL\Desktop\SMS\HNDIT\Student Management System.zip\Student Management System\Student Management System\obj\Debug\Student_Management_System.frmlogin.resources
+C:\Users\DELL\Desktop\SMS\HNDIT\Student Management System.zip\Student Management System\Student Management System\obj\Debug\Student_Management_System.frmmain.resources
+C:\Users\DELL\Desktop\SMS\HNDIT\Student Management System.zip\Student Management System\Student Management System\obj\Debug\Student_Management_System.frmRegStu.resources
+C:\Users\DELL\Desktop\SMS\HNDIT\Student Management System.zip\Student Management System\Student Management System\obj\Debug\Student_Management_System.frmViewStu.resources
+C:\Users\DELL\Desktop\SMS\HNDIT\Student Management System.zip\Student Management System\Student Management System\obj\Debug\Student_Management_System.Form5.resources
+C:\Users\DELL\Desktop\SMS\HNDIT\Student Management System.zip\Student Management System\Student Management System\obj\Debug\Student_Management_System.Properties.Resources.resources
+C:\Users\DELL\Desktop\SMS\HNDIT\Student Management System.zip\Student Management System\Student Management System\obj\Debug\Student Management System.csproj.GenerateResource.Cache
+C:\Users\DELL\Desktop\SMS\HNDIT\Student Management System.zip\Student Management System\Student Management System\obj\Debug\Student_Management_System.Form7.resources
